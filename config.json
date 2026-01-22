@@ -1,0 +1,21 @@
+{
+  "prop_firm": "Topstep",
+  "market": "NQ",
+  "execution_tf": "2m",
+
+  "max_trades_per_day": 4,
+  "soft_cap_after_2_losses": 2,
+  "hard_stop_after_r_loss": 2.0,
+
+  "risk_style": "balanced",
+
+  "quality_threshold": {
+    "base": 65,
+    "after_loss": 72
+  },
+
+  "learning": {
+    "session_learning": true,
+    "setup_learning": true
+  }
+}
